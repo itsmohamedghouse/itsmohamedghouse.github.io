@@ -2,10 +2,10 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>A Mohamed Ghouse, Registered Indian Patent Agent</title>
-  <meta name="description" content="A Mohamed Ghouse is a registered Indian patent agent (IN/PA 5961) and Senior Patent Specialist at Photon Legal, Bangalore, working across technologies including telecom, automotive, smart and connected devices, payments and software.">
-  <meta name="theme-color" content="#ffb627">
+  <meta name="description" content="A Mohamed Ghouse is a registered Indian patent agent (IN/PA 5961) and Senior Patent Specialist at Photon Legal, Bangalore, working across technologies including telecom, automotive, connected devices, payments and software.">
+  <meta name="theme-color" content="#ffffff">
   <link rel="canonical" href="https://itsmohamedghouse.github.io/">
   <meta property="og:type" content="profile">
   <meta property="og:title" content="A Mohamed Ghouse, Registered Indian Patent Agent">
@@ -14,7 +14,7 @@
   <meta property="og:image" content="https://itsmohamedghouse.github.io/share.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="mona-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
   <script type="application/ld+json">
   {
@@ -32,12 +32,9 @@
 <body>
   <a class="skip" href="#work">Skip to content</a>
 
-  <!-- Hero: the background scene and the headline change with the chosen technology -->
-  <section class="hero" id="hero">
-    <canvas id="scene" aria-hidden="true"></canvas>
-
-    <header class="top">
-      <a class="name" href="#hero">A Mohamed Ghouse</a>
+  <section class="hero" id="top">
+    <header>
+      <a class="name" href="#top">A Mohamed Ghouse</a>
       <nav aria-label="Main">
         <a href="#work">Work</a>
         <a href="#experience">Experience</a>
@@ -45,98 +42,103 @@
       </nav>
     </header>
 
-    <h1 class="sr">Mohamed Ghouse turns inventions into patents.</h1>
-    <span class="big turn" aria-hidden="true">I turn</span>
-    <span class="swap" id="swap" aria-hidden="true"><span class="word">inventions</span></span>
-    <span class="big into" aria-hidden="true">into</span>
-    <img class="me" id="me" src="mohamed.webp" width="1086" height="1404" alt="Mohamed Ghouse smiling, in a navy suit and blue tie" fetchpriority="high">
-    <span class="big patents" aria-hidden="true">patents</span>
-    <p class="hello">I'm Mohamed, a registered Indian patent agent (IN/PA&nbsp;5961) and Senior Patent Specialist at Photon&nbsp;Legal in Bangalore. I work across many kinds of technology.</p>
-
-    <div class="topics">
-      <div class="tabs" role="group" aria-label="Some of the technologies I work in">
-        <button type="button" data-word="inventions">All inventions</button>
-        <button type="button" data-word="5G networks">4G/5G</button>
-        <button type="button" data-word="ORAN">ORAN</button>
-        <button type="button" data-word="smart devices">Smart devices</button>
-        <button type="button" data-word="car systems">Automotive</button>
-        <button type="button" data-word="IoT devices">IoT</button>
-        <button type="button" data-word="digital payments">Digital payments</button>
-        <button type="button" data-word="software">Software</button>
-      </div>
-      <button type="button" class="pause" id="pause" aria-label="Pause the animation"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="i-pause" d="M5 3h4v14H5zM11 3h4v14h-4z"/><path class="i-play" d="M5 2.5v15l12-7.5z"/></svg></button>
+    <div class="intro">
+      <h1>
+        <span class="sr">I turn inventions into patents</span>
+        <span aria-hidden="true">I turn <span class="swap" id="swap" data-words="inventions|5G networks|smart devices|car systems|IoT devices|digital payments|software"><span>inventions</span></span> into patents</span>
+      </h1>
+      <p>I'm Mohamed, a registered Indian patent agent (IN/PA&nbsp;5961) and Senior Patent Specialist at Photon&nbsp;Legal in Bangalore.</p>
     </div>
+
+    <img class="portrait" src="portrait.webp" width="1086" height="1448" alt="Mohamed Ghouse smiling, seated in a navy suit and blue tie" fetchpriority="high">
   </section>
 
   <main>
-    <!-- Work, told through one invention. script.js draws the car and moves the scenes as you scroll. -->
-    <section class="story" id="work" aria-label="How I work">
+    <!-- Work: one invention followed from idea to portfolio. aircraft.js draws the 3D model. -->
+    <section class="work" id="work" aria-label="How I work">
       <div class="stage" id="stage">
-        <canvas id="world" aria-hidden="true"></canvas>
-        <div class="track" id="track">
-          <article>
-            <h2>Say someone invents a flying car</h2>
-            <p>I sit with inventors and R&amp;D teams, get to the heart of what they have built, and turn their disclosures into something that can be protected.</p>
-          </article>
-          <article>
-            <h2>Has anyone made one before?</h2>
-            <p>I run patentability and prior art searches, and analyse novelty and inventive step against what they turn up.</p>
-          </article>
-          <article>
-            <h2>So what exactly is new?</h2>
-            <p>Here, wheels that fold out into rotors. I advise on patentability, claim scope and how the portfolio should develop.</p>
-          </article>
-          <article>
-            <h2>Now write it all down</h2>
-            <p>I draft the specification and claims, and file them. Each sheet here stands for one application: more than 100 so far, in fields that include 4G/5G, ORAN, IoT, digital payments and software.</p>
-          </article>
-          <article>
-            <h2>The patent office has questions</h2>
-            <p>I answer them. I handle prosecution from end to end, including office action responses and hearings.</p>
-          </article>
-          <article>
-            <h2>One patent becomes a family</h2>
-            <p>I track deadlines, manage filings and coordinate with paralegals across several projects at once.</p>
-          </article>
-          <article>
-            <h2>Then I teach others to fly</h2>
-            <p>I train patent technologists who are new to the profession, review and supervise their work, and give clear instructions and feedback that help them improve.</p>
-          </article>
+        <img class="still" src="aircraft.webp" width="896" height="900" alt="" loading="lazy">
+        <canvas id="craft" aria-hidden="true"></canvas>
+        <div class="panels">
+        <article class="panel">
+          <h2>It starts with an idea, usually in pieces</h2>
+          <p>Say, an air taxi that folds to fit a parking space. I sit with inventors and R&amp;D teams, get to the heart of what they have built, and turn their disclosures into something that can be protected.</p>
+        </article>
+        <article class="panel">
+          <h2>Has it been done before?</h2>
+          <p>I run patentability and prior art searches, and analyse novelty and inventive step against what they turn up.</p>
+        </article>
+        <article class="panel">
+          <h2>What exactly is new?</h2>
+          <p>Here, the folding arms. I advise on patentability, claim scope and how the portfolio should develop.</p>
+        </article>
+        <article class="panel">
+          <h2>Then it has to be written down</h2>
+          <p>I draft the specification and claims, and file them. There are 100 sheets here, and I have drafted and filed more applications than that.</p>
+        </article>
+        <article class="panel">
+          <h2>The patent office pushes back</h2>
+          <p>I handle prosecution from end to end, including office action responses and hearings.</p>
+        </article>
+        <article class="panel">
+          <h2>One filing becomes a portfolio</h2>
+          <p>I track deadlines, manage filings and coordinate with paralegals across several projects at once.</p>
+        </article>
         </div>
-        <div class="steps" id="steps" role="group" aria-label="Jump to a stage">
+        <div class="steps" role="group" aria-label="Jump to a stage">
           <button type="button">Idea</button>
           <button type="button">Search</button>
           <button type="button">Claims</button>
           <button type="button">Drafting</button>
           <button type="button">Prosecution</button>
           <button type="button">Portfolio</button>
-          <button type="button">Mentoring</button>
         </div>
       </div>
     </section>
 
     <!-- Experience -->
-    <section class="bands" id="experience" aria-label="Experience">
-      <article style="--c: var(--coral)">
-        <h2 class="fit">Photon Legal</h2>
-        <p>Senior Patent Specialist</p><p>September 2026 to now</p>
-      </article>
-      <article style="--c: var(--sky)">
-        <h2 class="fit">K&amp;S Partners</h2>
-        <p>Associate</p><p>September 2021 to September 2026</p>
-      </article>
-      <article style="--c: var(--lime)">
-        <h2 class="fit">IN/PA 5961</h2>
-        <p>Registered Indian Patent Agent</p><p>Since May 2024</p>
-      </article>
+    <section class="experience" id="experience">
+      <h2>Experience</h2>
+      <div>
+        <ol>
+          <li>
+            <span class="when">Sep 2026 to now</span>
+            <div>
+              <h3>Senior Patent Specialist, Photon Legal</h3>
+            </div>
+          </li>
+          <li>
+            <span class="when">Sep 2021 to Sep 2026</span>
+            <div>
+              <h3>Associate, K&amp;S Partners</h3>
+              <p>Drafted and filed more than 100 patent applications. Handled office actions and hearings, ran prior art searches, and advised on claim scope and portfolio development. Trained new patent technologists and reviewed their work.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when">Since May 2024</span>
+            <div>
+              <h3>Registered Indian Patent Agent</h3>
+              <p>IN/PA 5961</p>
+            </div>
+          </li>
+        </ol>
+        <dl>
+          <div>
+            <dt>Technologies</dt>
+            <dd>4G/5G, ORAN, smart devices, automotive systems, IoT, digital payments and software, among others</dd>
+          </div>
+          <div>
+            <dt>Skills</dt>
+            <dd>Patent drafting and prosecution, prior art search, legal research and analysis, technical writing, stakeholder communication, project management, mentoring</dd>
+          </div>
+        </dl>
+      </div>
     </section>
   </main>
 
-  <!-- Contact -->
   <footer id="contact">
-    <canvas id="farewell" aria-hidden="true"></canvas>
-    <h2>Invented something?<br>Say hello</h2>
-    <a class="mail" id="mail" href="mailto:itsmohamedghouse@gmail.com">itsmohamedghouse<wbr>@gmail.com</a>
+    <h2>Get in touch</h2>
+    <a class="mail" href="mailto:itsmohamedghouse@gmail.com">itsmohamedghouse<wbr>@gmail.com</a>
     <div class="links">
       <button type="button" id="copy" hidden>Copy email</button>
       <a href="https://www.linkedin.com/in/itsmohamedghouse/">LinkedIn</a>
@@ -146,9 +148,10 @@
       <a href="resume.pdf">Resume</a>
       -->
     </div>
-    <p>&copy; <span id="year">2026</span> A Mohamed Ghouse, Bangalore, India</p>
+    <small>&copy; <span id="year">2026</span> A Mohamed Ghouse, Bangalore, India</small>
   </footer>
 
   <script src="script.js"></script>
+  <script src="aircraft.js" defer></script>
 </body>
 </html>
